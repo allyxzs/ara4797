@@ -1,0 +1,10 @@
+name: ara4797
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Theatre Production Chronicler — theatre production chronicler with timeline, milestones, notes and retrospective (ARA 4797, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4797:
+    main: src/main.cr
